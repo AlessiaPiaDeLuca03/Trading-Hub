@@ -729,7 +729,7 @@ aside{
 
     display:grid;
 
-    grid-template-columns:500fr 5fr;
+    grid-template-columns:6fr 1fr;
 
     gap:20px;
 
