@@ -55,6 +55,19 @@
 
 <section class="hero">
 
+    <video
+        autoplay
+        muted
+        loop
+        playsinline
+        class="video-bg">
+
+        <source
+            src="video/platforms-video.mp4"
+            type="video/mp4">
+
+    </video>
+
     <h1>
 
         Le migliori piattaforme di trading
@@ -67,6 +80,65 @@
         utilizzate dagli investitori.
 
     </p>
+
+</section>
+
+<div class="hero-buttons">
+
+    <a
+        href="https://www.etoro.com"
+        target="_blank"
+        class="btn">
+
+        eToro
+
+    </a>
+
+    <a
+        href="https://www.tradingview.com"
+        target="_blank"
+        class="btn">
+
+        TradingView
+
+    </a>
+
+    <a
+        href="https://www.interactivebrokers.com"
+        target="_blank"
+        class="btn">
+
+        IBKR
+
+    </a>
+
+</div>
+
+<section class="stats">
+
+    <div class="stat">
+
+        <h3>12+</h3>
+
+        <p>Mercati Analizzati</p>
+
+    </div>
+
+    <div class="stat">
+
+        <h3>4</h3>
+
+        <p>Piattaforme Premium</p>
+
+    </div>
+
+    <div class="stat">
+
+        <h3>24/7</h3>
+
+        <p>Mercati Crypto</p>
+
+    </div>
 
 </section>
 
@@ -96,6 +168,8 @@ Catalogo Piattaforme
 
 <th>Valutazione</th>
 
+<th>Info</th>
+
 </tr>
 
 </thead>
@@ -104,117 +178,156 @@ Catalogo Piattaforme
 
 <tr>
 
-<td>eToro</td>
+    <td>eToro</td>
 
-<td>Broker</td>
+    <td>Broker</td>
 
-<td>Principiante</td>
+    <td>Principiante</td>
 
-<td>9/10</td>
+    <td>9/10</td>
 
-</tr>
+   <td>
 
-<tr>
+    <a
+    href="https://www.etoro.com"
+    target="_blank"
+    class="market-btn">
 
-<td>TradingView</td>
+        Scopri
 
-<td>Analisi</td>
+    </a>
 
-<td>Tutti</td>
-
-<td>10/10</td>
-
-</tr>
-
-<tr>
-
-<td>Interactive Brokers</td>
-
-<td>Broker</td>
-
-<td>Esperto</td>
-
-<td>9/10</td>
+</td>
 
 </tr>
 
 <tr>
 
-<td>Plus500</td>
+    <td>TradingView</td>
 
-<td>CFD</td>
+    <td>Analisi</td>
 
-<td>Intermedio</td>
+    <td>Tutti</td>
 
-<td>8/10</td>
+    <td>10/10</td>
+
+    <td>
+
+        <a
+        href="https://www.tradingview.com"
+        target="_blank"
+        class="market-btn">
+
+    Scopri
+
+        </a>
+
+    </td>
+</tr>
+<tr>
+
+    <td>Interactive Brokers</td>
+
+    <td>Broker</td>
+
+    <td>Esperto</td>
+
+    <td>9/10</td>
+
+    <td>
+<a
+href="https://www.interactivebrokers.com"
+target="_blank"
+class="market-btn">
+
+    Scopri
+
+</a>
+    </td>
+
+</tr>
+
+<tr>
+
+    <td>Plus500</td>
+
+    <td>CFD</td>
+
+    <td>Intermedio</td>
+
+    <td>8/10</td>
+
+    <td>
+
+        <a
+href="https://www.plus500.com"
+target="_blank"
+class="market-btn">
+
+    Scopri
+
+</a>
+
+    </td>
 
 </tr>
 
 </tbody>
 
+
 </table>
 
+<section>
+
+    <h2>
+        🎯 Cosa vuoi tradare oggi?
+    </h2>
+
+    <p>
+        Seleziona un mercato per visualizzare le informazioni.
+    </p>
+
+    <div class="market-buttons">
+
+        <button class="market-btn" onclick="showMarket('bitcoin')">₿ Bitcoin</button>
+
+        <button class="market-btn" onclick="showMarket('ethereum')">Ξ Ethereum</button>
+
+        <button class="market-btn" onclick="showMarket('azioni')">📈 Azioni</button>
+
+        <button class="market-btn" onclick="showMarket('etf')">📊 ETF</button>
+
+        <button class="market-btn" onclick="showMarket('forex')">💱 Forex</button>
+
+        <button class="market-btn" onclick="showMarket('oro')">🥇 Oro</button>
+
+        <button class="market-btn" onclick="showMarket('argento')">🥈 Argento</button>
+
+        <button class="market-btn" onclick="showMarket('petrolio')">🛢️ Petrolio</button>
+
+        <button class="market-btn" onclick="showMarket('sp500')">🇺🇸 S&P 500</button>
+
+        <button class="market-btn" onclick="showMarket('nasdaq')">🇺🇸 Nasdaq</button>
+
+        <button class="market-btn" onclick="showMarket('dax')">🇩🇪 DAX</button>
+
+        <button class="market-btn" onclick="showMarket('reit')">🏠 REIT</button>
+
+    </div>
+
+    <div id="market-display" class="market-display">
+
+        <h3>
+            Scegli un mercato
+        </h3>
+
+        <p>
+            Premi uno dei pulsanti qui sopra.
+        </p>
+
+    </div>
+
 </section>
-<section>
-
-<h2>
-
-Mercati Disponibili
-
-</h2>
-
-<ul>
-
-<li>
-
-Criptovalute
-
-<ul>
-
-<li>Bitcoin</li>
-
-<li>Ethereum</li>
-
-<li>Solana</li>
-
-</ul>
-
-</li>
-
-<li>
-
-Azioni
-
-<ul>
-
-<li>Apple</li>
-
-<li>Microsoft</li>
-
-<li>Tesla</li>
-
-</ul>
-
-</li>
-
-<li>
-
-ETF
-
-<ul>
-
-<li>S&P 500</li>
-
-<li>MSCI World</li>
-
-</ul>
-
-</li>
-
-</ul>
-
-<section>
-
     <h2>
 
         Strumenti Consigliati
@@ -286,6 +399,48 @@ ETF
     </aside>
 
 </div>
+<script>
+
+function showMarket(market){
+
+const display =
+document.getElementById('market-display');
+
+const markets={
+
+bitcoin:"La criptovaluta più famosa al mondo.",
+
+ethereum:"La seconda criptovaluta per capitalizzazione.",
+
+azioni:"Investi in aziende come Apple, Tesla e Microsoft.",
+
+etf:"Fondi che replicano gli indici di mercato.",
+
+forex:"Trading sulle valute internazionali.",
+
+oro:"Bene rifugio storico degli investitori.",
+
+argento:"Metallo prezioso molto utilizzato nel trading.",
+
+petrolio:"Tra le materie prime più scambiate.",
+
+sp500:"Indice delle 500 principali aziende USA.",
+
+nasdaq:"Indice tecnologico americano.",
+
+dax:"Principale indice tedesco.",
+
+reit:"Investimenti nel settore immobiliare."
+
+};
+
+display.innerHTML=
+`<h3>${market.toUpperCase()}</h3>
+<p>${markets[market]}</p>`;
+
+}
+
+</script>
 
 </body>
 
