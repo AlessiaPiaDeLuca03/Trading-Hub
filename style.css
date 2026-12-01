@@ -190,3 +190,80 @@ tr:nth-child(even){
     background:
     rgba(255,255,255,0.03);
 }
+
+
+section{
+
+    margin-bottom:30px;
+}
+
+main section{
+
+    background:
+    rgba(255,255,255,0.03);
+
+    padding:25px;
+
+    border-radius:15px;
+
+    margin-bottom:25px;
+
+    border:
+    1px solid rgba(255,255,255,0.08);
+}
+
+h1{
+
+    margin-bottom:20px;
+}
+
+h2{
+
+    color:#22c55e;
+
+    margin-bottom:15px;
+}
+
+p{
+
+    margin-bottom:10px;
+}
+
+li{
+
+    margin-bottom:8px;
+}
+
+blockquote{
+
+    border-left:4px solid #22c55e;
+
+    padding-left:20px;
+
+    margin-top:15px;
+
+    font-style:italic;
+}
+
+aside{
+
+    background:#111827;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    height:fit-content;
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+    transition:0.3s;
+}
+
+.btn:hover{
+
+    background:#16a34a;
+}
