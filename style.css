@@ -162,3 +162,31 @@ aside{
 
     border-radius:15px;
 }
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:20px;
+}
+
+th,
+td{
+
+    padding:15px;
+
+    border:1px solid #334155;
+}
+
+th{
+
+    background:#111827;
+}
+
+tr:nth-child(even){
+
+    background:
+    rgba(255,255,255,0.03);
+}
