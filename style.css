@@ -118,3 +118,47 @@ body{
 
     border-radius:10px;
 }
+
+
+.layout{
+
+    display:grid;
+
+    grid-template-columns:3fr 1fr;
+
+    gap:20px;
+
+    padding:30px;
+}
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:20px;
+}
+
+.card{
+
+    background:
+    rgba(255,255,255,0.05);
+
+    border:
+    1px solid rgba(255,255,255,0.1);
+
+    padding:20px;
+
+    border-radius:15px;
+}
+
+aside{
+
+    background:#111827;
+
+    padding:20px;
+
+    border-radius:15px;
+}
